@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T16:22:13.887Z",
+  "generatedAt": "2026-11-29T16:21:40.348Z",
   "articles": [
+    {
+      "lang": "ar",
+      "slug": "work-after-agricultural-season",
+      "url": "/blog/work-after-agricultural-season.html",
+      "title": "كيف أستعد لنهاية الموسم الفلاحي وأبحث عن فرصة موسمية جديدة في أوروبا؟",
+      "excerpt": "اكتشف كيف تستعد لما بعد الموسم الفلاحي، وتستفيد من خبرتك السابقة، وتحدّث معلوماتك، وتبحث عن فرص موسمية جديدة مع التحقق من شروط العمل.",
+      "category": "seasonal-work",
+      "date": "2026-11-29",
+      "readingTime": 8,
+      "image": "/blog/images/WA-021_discrimination-at-work-europe.jpg",
+      "imageAlt": "عامل فلاحي يراجع ملاحظاته عن الخبرة السابقة ويخطط للبحث عن فرصة جديدة في موسم الحصاد",
+      "imageWidth": 1200,
+      "imageHeight": 600
+    },
     {
       "lang": "ar",
       "slug": "discrimination-at-work-europe",
@@ -9,7 +23,7 @@
       "title": "كيف تتصرف إذا تعرضت للتمييز في العمل بأوروبا بسبب لغتك أو جنسيتك؟",
       "excerpt": "تعرف على كيفية التمييز بين الخلاف المهني والسلوك التمييزي، وتوثيق الوقائع وحفظ الأدلة والتوجه إلى الجهة المختصة مع مواصلة البحث عن فرص أخرى.",
       "category": "worker-rights",
-      "date": "2026-11-28",
+      "date": "2026-11-27",
       "readingTime": 9,
       "image": "/blog/images/WA-020_difference-between-permanent-and-temporary-contracts.jpg",
       "imageAlt": "عامل يراجع ملاحظات ومراسلات مهنية على مكتب استعداداً لتوثيق واقعة تمييز في مكان العمل",
