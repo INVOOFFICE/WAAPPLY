@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T16:21:17.942Z",
+  "generatedAt": "2026-12-01T16:23:05.176Z",
   "articles": [
+    {
+      "lang": "ar",
+      "slug": "haqq-al-amal-fi-europe",
+      "url": "/blog/haqq-al-amal-fi-europe.html",
+      "title": "كيف أتحقق من حقّي في العمل بأوروبا قبل اختيار بلد الوجهة؟",
+      "excerpt": "تعرف إلى خطوات التحقق من حق العمل في أوروبا، وأثر الجنسية والإقامة، وكيف تراجع المصادر الرسمية قبل إرسال طلبات التوظيف.",
+      "category": "work-in-europe",
+      "date": "2026-12-01",
+      "readingTime": 8,
+      "image": "/blog/images/WA-023_vocational-training-work-europe.jpg",
+      "imageAlt": "باحث عن عمل يراجع إعلان وظيفة ووثائق الإقامة للتحقق من أهليته للعمل في بلد أوروبي",
+      "imageWidth": 1200,
+      "imageHeight": 600
+    },
     {
       "lang": "ar",
       "slug": "vocational-training-work-europe",
@@ -9,7 +23,7 @@
       "title": "كيف أختار تدريبًا مهنيًا قصيرًا يساعدني على الحصول على أول عمل في أوروبا؟",
       "excerpt": "تعرف على طريقة اختيار تدريب مهني قصير يرتبط بمتطلبات الوظيفة، والتحقق من الشهادة، وتطوير مهارات عملية مع مواصلة التقديم إلى فرص العمل المناسبة.",
       "category": "work-no-experience",
-      "date": "2026-11-30",
+      "date": "2026-11-29",
       "readingTime": 9,
       "image": "/blog/images/WA-022_work-after-agricultural-season.jpg",
       "imageAlt": "باحث عن عمل يراجع محتوى تدريب مهني قصير ويقارن المهارات المطلوبة في إعلانات الوظائف",
