@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T16:23:05.176Z",
+  "generatedAt": "2026-12-02T16:21:27.941Z",
   "articles": [
+    {
+      "lang": "ar",
+      "slug": "sharh-fajawat-alamal-fi-alsira-aldhatiya",
+      "url": "/blog/sharh-fajawat-alamal-fi-alsira-aldhatiya.html",
+      "title": "كيف أشرح فترات الانقطاع عن العمل في سيرتي الذاتية دون إضعاف طلبي؟",
+      "excerpt": "خطوات عملية لشرح فترات الانقطاع المهني في السيرة الذاتية، مع صيغ جاهزة للتعديل ونصائح لتجنب التواريخ المتناقضة والخبرات غير الصحيحة.",
+      "category": "apply-guides",
+      "date": "2026-12-02",
+      "readingTime": 9,
+      "image": "/blog/images/WA-024_haqq-al-amal-fi-europe.jpg",
+      "imageAlt": "باحث عن عمل يراجع سيرته الذاتية على حاسوب محمول ويقارن تواريخ خبراته المهنية قبل التقديم إلى وظيفة في أوروبا",
+      "imageWidth": 1200,
+      "imageHeight": 600
+    },
     {
       "lang": "ar",
       "slug": "haqq-al-amal-fi-europe",
@@ -9,7 +23,7 @@
       "title": "كيف أتحقق من حقّي في العمل بأوروبا قبل اختيار بلد الوجهة؟",
       "excerpt": "تعرف إلى خطوات التحقق من حق العمل في أوروبا، وأثر الجنسية والإقامة، وكيف تراجع المصادر الرسمية قبل إرسال طلبات التوظيف.",
       "category": "work-in-europe",
-      "date": "2026-12-01",
+      "date": "2026-11-30",
       "readingTime": 8,
       "image": "/blog/images/WA-023_vocational-training-work-europe.jpg",
       "imageAlt": "باحث عن عمل يراجع إعلان وظيفة ووثائق الإقامة للتحقق من أهليته للعمل في بلد أوروبي",
