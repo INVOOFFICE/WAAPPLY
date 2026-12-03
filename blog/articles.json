@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T16:21:27.941Z",
+  "generatedAt": "2026-12-03T16:21:19.774Z",
   "articles": [
+    {
+      "lang": "ar",
+      "slug": "belgium-job-search-by-language-region",
+      "url": "/blog/belgium-job-search-by-language-region.html",
+      "title": "كيف أبحث عن عمل في بلجيكا إذا كنت لا أعرف أي منطقة لغوية تناسب مهاراتي؟",
+      "excerpt": "دليل عملي لفهم المناطق اللغوية البلجيكية، وقراءة شروط اللغة في عروض العمل، واختيار فرص مناسبة لمستواك ومهاراتك.",
+      "category": "work-by-country",
+      "date": "2026-12-03",
+      "readingTime": 9,
+      "image": "/blog/images/WA-025_sharh-fajawat-alamal-fi-alsira-aldhatiya.jpg",
+      "imageAlt": "باحث عن عمل يراجع إعلانات توظيف ومتطلبات اللغة في مناطق بلجيكا المختلفة باستخدام حاسوب محمول",
+      "imageWidth": 1200,
+      "imageHeight": 600
+    },
     {
       "lang": "ar",
       "slug": "sharh-fajawat-alamal-fi-alsira-aldhatiya",
@@ -9,7 +23,7 @@
       "title": "كيف أشرح فترات الانقطاع عن العمل في سيرتي الذاتية دون إضعاف طلبي؟",
       "excerpt": "خطوات عملية لشرح فترات الانقطاع المهني في السيرة الذاتية، مع صيغ جاهزة للتعديل ونصائح لتجنب التواريخ المتناقضة والخبرات غير الصحيحة.",
       "category": "apply-guides",
-      "date": "2026-12-02",
+      "date": "2026-12-01",
       "readingTime": 9,
       "image": "/blog/images/WA-024_haqq-al-amal-fi-europe.jpg",
       "imageAlt": "باحث عن عمل يراجع سيرته الذاتية على حاسوب محمول ويقارن تواريخ خبراته المهنية قبل التقديم إلى وظيفة في أوروبا",
