@@ -59,7 +59,8 @@
   .reviews-grid{grid-template-columns:1fr;}
   .gr-card,
   .ca-card,
-  .wa-card{padding:52px var(--space-7) 48px;}
+  .wa-card,
+  .fr-card{padding:52px var(--space-7) 48px;}
 }
 
 @media(max-width:600px){
@@ -88,22 +89,28 @@
   /* Google Reviews + Canada mobile */
   .gr-card,
   .ca-card,
-  .wa-card{padding:40px var(--space-5) 36px; border-radius:var(--radius);}
+  .wa-card,
+  .fr-card{padding:40px var(--space-5) 36px; border-radius:var(--radius);}
   .gr-brand,
   .ca-brand,
-  .wa-brand{flex-wrap:wrap; justify-content:center; row-gap:var(--space-1);}
+  .wa-brand,
+  .fr-brand{flex-wrap:wrap; justify-content:center; row-gap:var(--space-1);}
   .gr-title,
   .ca-title,
-  .wa-title{font-size:clamp(24px, 6vw, 32px);}
+  .wa-title,
+  .fr-title{font-size:clamp(24px, 6vw, 32px);}
   .gr-sub,
   .ca-sub,
-  .wa-sub{font-size:var(--fs-base);}
+  .wa-sub,
+  .fr-sub{font-size:var(--fs-base);}
   .gr-actions,
   .ca-actions,
-  .wa-actions{flex-direction:column; align-items:stretch; gap:var(--space-3); padding-top:var(--space-7);}
+  .wa-actions,
+  .fr-actions{flex-direction:column; align-items:stretch; gap:var(--space-3); padding-top:var(--space-7);}
   .gr-actions .btn,
   .ca-actions .btn,
-  .wa-actions .btn{width:100%; min-width:0;}
+  .wa-actions .btn,
+  .fr-actions .btn{width:100%; min-width:0;}
 
   /* Google Reviews footer link */
 
@@ -133,12 +140,12 @@
   /* Promo hero mobile */
   .promo-hero-inner{padding:40px 16px 32px;}
   .promo-badge{font-size:11px; padding:5px 14px;}
-  .promo-hero-title{font-size:clamp(24px,7vw,32px);}
-  .promo-brand-stack{margin-bottom:22px;}
+  .promo-hero-title{font-size:clamp(26px,8vw,34px);}
+  .promo-brand-stack{margin-bottom:24px;}
   .promo-choice-box{margin-bottom:24px; border-radius:var(--radius);}
   .promo-choice-card{padding:20px 16px;}
   .promo-choice-title{font-size:clamp(20px,5.4vw,24px); margin-bottom:16px;}
-  .promo-choice-cta .btn,.promo-choice-cta .promo-btn-outline-green{max-width:100%;}
+  .promo-choice-cta .btn,.promo-choice-cta .promo-btn-outline-green{max-width:100%; min-height:56px;}
   .promo-offer-title{font-size:clamp(20px,5.6vw,26px); margin-bottom:14px;}
   .promo-metrics{gap:10px 0;}
   .promo-metric{flex:1 1 50%; padding:8px 6px;}
