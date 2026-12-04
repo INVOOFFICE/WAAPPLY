@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T16:21:19.774Z",
+  "generatedAt": "2026-12-04T16:21:18.425Z",
   "articles": [
+    {
+      "lang": "ar",
+      "slug": "difference-between-hotel-cleaning-and-office-cleaning",
+      "url": "/blog/difference-between-hotel-cleaning-and-office-cleaning.html",
+      "title": "كيف أميّز بين مهام العمل في تنظيف الفنادق وتنظيف المكاتب في أوروبا قبل اختيار الوظيفة؟",
+      "excerpt": "مقارنة عملية بين تنظيف الفنادق والمكاتب في أوروبا، تشمل المسؤوليات والأدوات والمهارات والأسئلة التي تساعدكم على فهم الوظيفة قبل اختيارها.",
+      "category": "work-by-sector",
+      "date": "2026-12-04",
+      "readingTime": 8,
+      "image": "/blog/images/WA-026_belgium-job-search-by-language-region.jpg",
+      "imageAlt": "عامل نظافة يرتب غرفة فندق وعاملة تنظف مكتباً حديثاً في مشهد مقارن لطبيعة العمل في قطاع النظافة",
+      "imageWidth": 1200,
+      "imageHeight": 600
+    },
     {
       "lang": "ar",
       "slug": "belgium-job-search-by-language-region",
@@ -9,7 +23,7 @@
       "title": "كيف أبحث عن عمل في بلجيكا إذا كنت لا أعرف أي منطقة لغوية تناسب مهاراتي؟",
       "excerpt": "دليل عملي لفهم المناطق اللغوية البلجيكية، وقراءة شروط اللغة في عروض العمل، واختيار فرص مناسبة لمستواك ومهاراتك.",
       "category": "work-by-country",
-      "date": "2026-12-03",
+      "date": "2026-12-02",
       "readingTime": 9,
       "image": "/blog/images/WA-025_sharh-fajawat-alamal-fi-alsira-aldhatiya.jpg",
       "imageAlt": "باحث عن عمل يراجع إعلانات توظيف ومتطلبات اللغة في مناطق بلجيكا المختلفة باستخدام حاسوب محمول",
