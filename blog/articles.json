@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T16:21:18.425Z",
+  "generatedAt": "2026-12-05T16:21:25.987Z",
   "articles": [
+    {
+      "lang": "ar",
+      "slug": "fatrat-altajriba-fi-aqd-alamal",
+      "url": "/blog/fatrat-altajriba-fi-aqd-alamal.html",
+      "title": "ماذا تعني فترة التجربة في عقد العمل بأوروبا، وكيف تستعد لها؟",
+      "excerpt": "دليل عملي لفهم فترة التجربة في أوروبا، وتحديد المهارات المطلوبة، وطلب ملاحظات واضحة، والتحقق من شروط العقد قبل بدء الوظيفة.",
+      "category": "work-conditions",
+      "date": "2026-12-05",
+      "readingTime": 9,
+      "image": "/blog/images/WA-027_difference-between-hotel-cleaning-and-office-cleaning.jpg",
+      "imageAlt": "موظف جديد في بيئة عمل صناعية أوروبية يناقش مع مسؤوله المهام ومعايير تقييم الأداء خلال فترة التجربة",
+      "imageWidth": 1200,
+      "imageHeight": 600
+    },
     {
       "lang": "ar",
       "slug": "difference-between-hotel-cleaning-and-office-cleaning",
@@ -9,7 +23,7 @@
       "title": "كيف أميّز بين مهام العمل في تنظيف الفنادق وتنظيف المكاتب في أوروبا قبل اختيار الوظيفة؟",
       "excerpt": "مقارنة عملية بين تنظيف الفنادق والمكاتب في أوروبا، تشمل المسؤوليات والأدوات والمهارات والأسئلة التي تساعدكم على فهم الوظيفة قبل اختيارها.",
       "category": "work-by-sector",
-      "date": "2026-12-04",
+      "date": "2026-12-03",
       "readingTime": 8,
       "image": "/blog/images/WA-026_belgium-job-search-by-language-region.jpg",
       "imageAlt": "عامل نظافة يرتب غرفة فندق وعاملة تنظف مكتباً حديثاً في مشهد مقارن لطبيعة العمل في قطاع النظافة",
