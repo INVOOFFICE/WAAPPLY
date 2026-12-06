@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T16:21:25.987Z",
+  "generatedAt": "2026-12-06T16:21:30.586Z",
   "articles": [
+    {
+      "lang": "ar",
+      "slug": "work-on-dangerous-machines-without-training",
+      "url": "/blog/work-on-dangerous-machines-without-training.html",
+      "title": "ماذا تفعل إذا طُلب منك تشغيل آلة خطرة دون تدريب كافٍ في أوروبا؟",
+      "excerpt": "دليل عملي للتصرف عند طلب تشغيل معدات خطرة دون تدريب كافٍ، يشمل طلب تعليمات السلامة وتوثيق المخاوف والرجوع إلى الجهات المختصة.",
+      "category": "worker-rights",
+      "date": "2026-12-06",
+      "readingTime": 9,
+      "image": "/blog/images/WA-028_fatrat-altajriba-fi-aqd-alamal.jpg",
+      "imageAlt": "عامل جديد في مصنع أوروبي يناقش تعليمات السلامة مع مشرف أمام آلة صناعية مزودة بحواجز حماية",
+      "imageWidth": 1200,
+      "imageHeight": 600
+    },
     {
       "lang": "ar",
       "slug": "fatrat-altajriba-fi-aqd-alamal",
@@ -9,7 +23,7 @@
       "title": "ماذا تعني فترة التجربة في عقد العمل بأوروبا، وكيف تستعد لها؟",
       "excerpt": "دليل عملي لفهم فترة التجربة في أوروبا، وتحديد المهارات المطلوبة، وطلب ملاحظات واضحة، والتحقق من شروط العقد قبل بدء الوظيفة.",
       "category": "work-conditions",
-      "date": "2026-12-05",
+      "date": "2026-12-04",
       "readingTime": 9,
       "image": "/blog/images/WA-027_difference-between-hotel-cleaning-and-office-cleaning.jpg",
       "imageAlt": "موظف جديد في بيئة عمل صناعية أوروبية يناقش مع مسؤوله المهام ومعايير تقييم الأداء خلال فترة التجربة",
