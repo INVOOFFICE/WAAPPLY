@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T16:21:30.586Z",
+  "generatedAt": "2026-12-07T16:21:54.127Z",
   "articles": [
+    {
+      "lang": "ar",
+      "slug": "difference-between-indoor-and-outdoor-seasonal-work",
+      "url": "/blog/difference-between-indoor-and-outdoor-seasonal-work.html",
+      "title": "كيف تختار بين العمل الموسمي داخل المباني والعمل في الحقول بأوروبا؟",
+      "excerpt": "مقارنة عملية بين العمل الموسمي في الحقول وداخل المنشآت الزراعية، تشمل المهام اليومية والجهد البدني والظروف المحيطة وخطوات اختيار وظيفة مناسبة.",
+      "category": "seasonal-work",
+      "date": "2026-12-07",
+      "readingTime": 9,
+      "image": "/blog/images/WA-029_work-on-dangerous-machines-without-training.jpg",
+      "imageAlt": "مقارنة بين عمال يجنون المحاصيل في حقل أوروبي وعمال يفرزون المنتجات الزراعية داخل منشأة تعبئة",
+      "imageWidth": 1200,
+      "imageHeight": 600
+    },
     {
       "lang": "ar",
       "slug": "work-on-dangerous-machines-without-training",
@@ -9,7 +23,7 @@
       "title": "ماذا تفعل إذا طُلب منك تشغيل آلة خطرة دون تدريب كافٍ في أوروبا؟",
       "excerpt": "دليل عملي للتصرف عند طلب تشغيل معدات خطرة دون تدريب كافٍ، يشمل طلب تعليمات السلامة وتوثيق المخاوف والرجوع إلى الجهات المختصة.",
       "category": "worker-rights",
-      "date": "2026-12-06",
+      "date": "2026-12-05",
       "readingTime": 9,
       "image": "/blog/images/WA-028_fatrat-altajriba-fi-aqd-alamal.jpg",
       "imageAlt": "عامل جديد في مصنع أوروبي يناقش تعليمات السلامة مع مشرف أمام آلة صناعية مزودة بحواجز حماية",
