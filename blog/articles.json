@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T16:21:43.580Z",
+  "generatedAt": "2026-12-09T16:22:35.100Z",
   "articles": [
+    {
+      "lang": "ar",
+      "slug": "search-for-jobs-in-europe-in-different-languages",
+      "url": "/blog/search-for-jobs-in-europe-in-different-languages.html",
+      "title": "لماذا لا أجد وظائف مناسبة في أوروبا عندما أبحث بالعربية فقط؟",
+      "excerpt": "خطوات عملية لتوسيع البحث عن وظائف في أوروبا باستخدام مسميات مهنية بلغات مختلفة، مع التحقق من دقة الترجمة ومتطلبات اللغة والعمل.",
+      "category": "work-in-europe",
+      "date": "2026-12-09",
+      "readingTime": 9,
+      "image": "/blog/images/WA-031_first-day-at-work-without-experience.jpg",
+      "imageAlt": "باحث عن عمل يراجع إعلانات وظائف أوروبية بلغات مختلفة على حاسوبه ويقارن أسماء المهن ومتطلبات الوظائف",
+      "imageWidth": 1200,
+      "imageHeight": 600
+    },
     {
       "lang": "ar",
       "slug": "first-day-at-work-without-experience",
@@ -9,7 +23,7 @@
       "title": "كيف أستعد ليومي الأول في وظيفة بأوروبا إذا لم أعمل من قبل؟",
       "excerpt": "دليل عملي للاستعداد لأول يوم في وظيفة بأوروبا دون خبرة سابقة، يشمل التعامل مع المشرف والزملاء وفهم المهام وتجنب الأخطاء الشائعة.",
       "category": "work-no-experience",
-      "date": "2026-12-08",
+      "date": "2026-12-07",
       "readingTime": 9,
       "image": "/blog/images/WA-030_difference-between-indoor-and-outdoor-seasonal-work.jpg",
       "imageAlt": "موظف مبتدئ في مكان عمل أوروبي يستمع إلى تعليمات مشرفه ويتعرف على مهامه الجديدة",
