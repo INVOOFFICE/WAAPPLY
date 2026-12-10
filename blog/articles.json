@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T16:22:35.100Z",
+  "generatedAt": "2026-12-10T16:21:12.882Z",
   "articles": [
+    {
+      "lang": "ar",
+      "slug": "organizing-job-application-documents",
+      "url": "/blog/organizing-job-application-documents.html",
+      "title": "كيف أجهز ملفات طلب التوظيف في أوروبا إذا كانت الشهادات والوثائق موزعة بين الهاتف والبريد الإلكتروني؟",
+      "excerpt": "دليل لتنظيم ملفات التقديم على وظائف في أوروبا، من جمع الشهادات والسيرة الذاتية إلى تسمية النسخ وفحص المرفقات وحماية المعلومات الشخصية.",
+      "category": "apply-guides",
+      "date": "2026-12-10",
+      "readingTime": 8,
+      "image": "/blog/images/WA-032_search-for-jobs-in-europe-in-different-languages.jpg",
+      "imageAlt": "باحث عن عمل يرتب ملفات السيرة الذاتية والشهادات المهنية على الحاسوب بجوار هاتفه",
+      "imageWidth": 1200,
+      "imageHeight": 600
+    },
     {
       "lang": "ar",
       "slug": "search-for-jobs-in-europe-in-different-languages",
@@ -9,7 +23,7 @@
       "title": "لماذا لا أجد وظائف مناسبة في أوروبا عندما أبحث بالعربية فقط؟",
       "excerpt": "خطوات عملية لتوسيع البحث عن وظائف في أوروبا باستخدام مسميات مهنية بلغات مختلفة، مع التحقق من دقة الترجمة ومتطلبات اللغة والعمل.",
       "category": "work-in-europe",
-      "date": "2026-12-09",
+      "date": "2026-12-08",
       "readingTime": 9,
       "image": "/blog/images/WA-031_first-day-at-work-without-experience.jpg",
       "imageAlt": "باحث عن عمل يراجع إعلانات وظائف أوروبية بلغات مختلفة على حاسوبه ويقارن أسماء المهن ومتطلبات الوظائف",
