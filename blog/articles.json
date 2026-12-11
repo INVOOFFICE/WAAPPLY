@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T16:21:12.882Z",
+  "generatedAt": "2026-12-11T16:21:28.903Z",
   "articles": [
+    {
+      "lang": "ar",
+      "slug": "job-search-in-spain-by-region",
+      "url": "/blog/job-search-in-spain-by-region.html",
+      "title": "كيف أحدد المناطق المناسبة للبحث عن عمل في إسبانيا إذا كنت لا أعرف أين توجد فرص مهنتي؟",
+      "excerpt": "خطوات عملية لاختيار مناطق البحث عن العمل في إسبانيا باستخدام مرصد المهن وخرائط الإعلانات، مع مقارنة متطلبات الوظائف بمؤهلاتكم.",
+      "category": "work-by-country",
+      "date": "2026-12-11",
+      "readingTime": 9,
+      "image": "/blog/images/WA-033_organizing-job-application-documents.jpg",
+      "imageAlt": "باحث عن عمل يراجع خريطة إسبانيا وإعلانات الوظائف على شاشة حاسوب لتحديد المناطق المرتبطة بمهنته",
+      "imageWidth": 1200,
+      "imageHeight": 600
+    },
     {
       "lang": "ar",
       "slug": "organizing-job-application-documents",
@@ -9,7 +23,7 @@
       "title": "كيف أجهز ملفات طلب التوظيف في أوروبا إذا كانت الشهادات والوثائق موزعة بين الهاتف والبريد الإلكتروني؟",
       "excerpt": "دليل لتنظيم ملفات التقديم على وظائف في أوروبا، من جمع الشهادات والسيرة الذاتية إلى تسمية النسخ وفحص المرفقات وحماية المعلومات الشخصية.",
       "category": "apply-guides",
-      "date": "2026-12-10",
+      "date": "2026-12-09",
       "readingTime": 8,
       "image": "/blog/images/WA-032_search-for-jobs-in-europe-in-different-languages.jpg",
       "imageAlt": "باحث عن عمل يرتب ملفات السيرة الذاتية والشهادات المهنية على الحاسوب بجوار هاتفه",
