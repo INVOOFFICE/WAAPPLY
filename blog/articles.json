@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T16:21:28.903Z",
+  "generatedAt": "2026-12-12T16:21:32.421Z",
   "articles": [
+    {
+      "lang": "ar",
+      "slug": "factory-quality-control-jobs",
+      "url": "/blog/factory-quality-control-jobs.html",
+      "title": "كيف أفهم الفرق بين وظائف الإنتاج ومراقبة الجودة في المصانع الأوروبية قبل البحث عن عمل؟",
+      "excerpt": "شرح عملي لطبيعة وظائف مراقبة الجودة في المصانع الأوروبية، ومراحل الفحص والفرق بينها وبين الإنتاج وكيفية قراءة متطلبات الإعلانات.",
+      "category": "work-by-sector",
+      "date": "2026-12-12",
+      "readingTime": 8,
+      "image": "/blog/images/WA-034_job-search-in-spain-by-region.jpg",
+      "imageAlt": "عامل في مصنع يفحص قطعة مصنعة باستخدام أداة قياس ويسجل نتيجة الفحص بجوار خط الإنتاج",
+      "imageWidth": 1200,
+      "imageHeight": 600
+    },
     {
       "lang": "ar",
       "slug": "job-search-in-spain-by-region",
@@ -9,7 +23,7 @@
       "title": "كيف أحدد المناطق المناسبة للبحث عن عمل في إسبانيا إذا كنت لا أعرف أين توجد فرص مهنتي؟",
       "excerpt": "خطوات عملية لاختيار مناطق البحث عن العمل في إسبانيا باستخدام مرصد المهن وخرائط الإعلانات، مع مقارنة متطلبات الوظائف بمؤهلاتكم.",
       "category": "work-by-country",
-      "date": "2026-12-11",
+      "date": "2026-12-10",
       "readingTime": 9,
       "image": "/blog/images/WA-033_organizing-job-application-documents.jpg",
       "imageAlt": "باحث عن عمل يراجع خريطة إسبانيا وإعلانات الوظائف على شاشة حاسوب لتحديد المناطق المرتبطة بمهنته",
