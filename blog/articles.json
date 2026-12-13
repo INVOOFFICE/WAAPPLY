@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T16:21:32.421Z",
+  "generatedAt": "2026-12-13T16:21:12.458Z",
   "articles": [
+    {
+      "lang": "ar",
+      "slug": "additional-duties-in-employment-contract",
+      "url": "/blog/additional-duties-in-employment-contract.html",
+      "title": "ماذا تعني عبارة المهام الأخرى التي يحددها صاحب العمل في عقد العمل بأوروبا؟",
+      "excerpt": "يوضح المقال معنى المهام الإضافية في عقد العمل، وكيفية التمييز بين المسؤوليات المعتادة والتغييرات المحتملة، مع خطوات عملية لفهم البنود الغامضة.",
+      "category": "work-conditions",
+      "date": "2026-12-13",
+      "readingTime": 8,
+      "image": "/blog/images/WA-035_factory-quality-control-jobs.jpg",
+      "imageAlt": "باحث عن عمل يراجع عقد توظيف ووصفاً وظيفياً على مكتب ويقارن بين المسؤوليات الأساسية والمهام الإضافية",
+      "imageWidth": 1200,
+      "imageHeight": 600
+    },
     {
       "lang": "ar",
       "slug": "factory-quality-control-jobs",
@@ -9,7 +23,7 @@
       "title": "كيف أفهم الفرق بين وظائف الإنتاج ومراقبة الجودة في المصانع الأوروبية قبل البحث عن عمل؟",
       "excerpt": "شرح عملي لطبيعة وظائف مراقبة الجودة في المصانع الأوروبية، ومراحل الفحص والفرق بينها وبين الإنتاج وكيفية قراءة متطلبات الإعلانات.",
       "category": "work-by-sector",
-      "date": "2026-12-12",
+      "date": "2026-12-11",
       "readingTime": 8,
       "image": "/blog/images/WA-034_job-search-in-spain-by-region.jpg",
       "imageAlt": "عامل في مصنع يفحص قطعة مصنعة باستخدام أداة قياس ويسجل نتيجة الفحص بجوار خط الإنتاج",
