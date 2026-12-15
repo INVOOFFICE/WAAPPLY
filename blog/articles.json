@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T16:21:33.422Z",
+  "generatedAt": "2026-12-15T16:21:30.413Z",
   "articles": [
+    {
+      "lang": "ar",
+      "slug": "physical-readiness-seasonal-work",
+      "url": "/blog/physical-readiness-seasonal-work.html",
+      "title": "كيف أقيّم قدرتي على تحمّل العمل الموسمي قبل التقديم إلى وظائف الحصاد؟",
+      "excerpt": "تعرّفوا على كيفية مقارنة متطلبات الحصاد بقدراتكم، والأسئلة التي ينبغي طرحها لفهم المهام اليومية قبل التقديم إلى عمل موسمي.",
+      "category": "seasonal-work",
+      "date": "2026-12-15",
+      "readingTime": 9,
+      "image": "/blog/images/WA-037_undeclared-work-europe.jpg",
+      "imageAlt": "عامل يجمع المحاصيل في حقل زراعي أثناء تقييم متطلبات العمل الموسمي",
+      "imageWidth": 1200,
+      "imageHeight": 600
+    },
     {
       "lang": "ar",
       "slug": "undeclared-work-europe",
@@ -9,7 +23,7 @@
       "title": "كيف أتصرف إذا طلب مني صاحب العمل العمل دون تسجيل العلاقة المهنية؟",
       "excerpt": "تعرّف إلى مخاطر العمل غير المعلن في أوروبا، وكيف تحتفظ بالأدلة وتطلب توضيحاً مكتوباً وتتحقق من وضع العلاقة المهنية لدى الجهات المختصة.",
       "category": "worker-rights",
-      "date": "2026-12-14",
+      "date": "2026-12-13",
       "readingTime": 9,
       "image": "/blog/images/WA-036_additional-duties-in-employment-contract.jpg",
       "imageAlt": "عامل يراجع مراسلات ووثائق مهنية للتحقق من توثيق علاقة العمل وحماية حقوقه",
