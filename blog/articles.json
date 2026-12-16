@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T16:21:30.413Z",
+  "generatedAt": "2026-12-16T16:21:40.877Z",
   "articles": [
+    {
+      "lang": "ar",
+      "slug": "jobs-for-beginners-in-europe-experience-requirements",
+      "url": "/blog/jobs-for-beginners-in-europe-experience-requirements.html",
+      "title": "كيف أميز بين وظيفة تقبل المبتدئين ووظيفة تشترط خبرة سابقة في أوروبا؟",
+      "excerpt": "تعرف على طريقة عملية لقراءة شروط الخبرة في إعلانات العمل الأوروبية، ومقارنة التدريب والإشراف وتحديد الوظائف المناسبة للمبتدئين.",
+      "category": "work-no-experience",
+      "date": "2026-12-16",
+      "readingTime": 9,
+      "image": "/blog/images/WA-038_physical-readiness-seasonal-work.jpg",
+      "imageAlt": "باحث عن عمل مبتدئ يقارن إعلانات وظائف أوروبية ومتطلبات الخبرة والتدريب على حاسوب محمول",
+      "imageWidth": 1200,
+      "imageHeight": 600
+    },
     {
       "lang": "ar",
       "slug": "physical-readiness-seasonal-work",
@@ -9,7 +23,7 @@
       "title": "كيف أقيّم قدرتي على تحمّل العمل الموسمي قبل التقديم إلى وظائف الحصاد؟",
       "excerpt": "تعرّفوا على كيفية مقارنة متطلبات الحصاد بقدراتكم، والأسئلة التي ينبغي طرحها لفهم المهام اليومية قبل التقديم إلى عمل موسمي.",
       "category": "seasonal-work",
-      "date": "2026-12-15",
+      "date": "2026-12-14",
       "readingTime": 9,
       "image": "/blog/images/WA-037_undeclared-work-europe.jpg",
       "imageAlt": "عامل يجمع المحاصيل في حقل زراعي أثناء تقييم متطلبات العمل الموسمي",
