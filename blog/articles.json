@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T16:21:40.877Z",
+  "generatedAt": "2026-12-17T16:21:11.481Z",
   "articles": [
+    {
+      "lang": "ar",
+      "slug": "job-offer-sources-in-europe",
+      "url": "/blog/job-offer-sources-in-europe.html",
+      "title": "أين أجد عروض العمل في أوروبا التي لا تظهر في مواقع التوظيف العامة؟",
+      "excerpt": "دليل عملي لاكتشاف عروض العمل الأوروبية عبر صفحات الشركات والبوابات الرسمية والمنصات المتخصصة، مع طريقة لتنظيم المصادر وتجنب الإعلانات المكررة.",
+      "category": "work-in-europe",
+      "date": "2026-12-17",
+      "readingTime": 9,
+      "image": "/blog/images/WA-039_jobs-for-beginners-in-europe-experience-requirements.jpg",
+      "imageAlt": "باحث عن عمل يقارن إعلانات الوظائف الأوروبية على حاسوب محمول ويستكشف صفحات التوظيف الرسمية للشركات",
+      "imageWidth": 1200,
+      "imageHeight": 600
+    },
     {
       "lang": "ar",
       "slug": "jobs-for-beginners-in-europe-experience-requirements",
@@ -9,7 +23,7 @@
       "title": "كيف أميز بين وظيفة تقبل المبتدئين ووظيفة تشترط خبرة سابقة في أوروبا؟",
       "excerpt": "تعرف على طريقة عملية لقراءة شروط الخبرة في إعلانات العمل الأوروبية، ومقارنة التدريب والإشراف وتحديد الوظائف المناسبة للمبتدئين.",
       "category": "work-no-experience",
-      "date": "2026-12-16",
+      "date": "2026-12-15",
       "readingTime": 9,
       "image": "/blog/images/WA-038_physical-readiness-seasonal-work.jpg",
       "imageAlt": "باحث عن عمل مبتدئ يقارن إعلانات وظائف أوروبية ومتطلبات الخبرة والتدريب على حاسوب محمول",
