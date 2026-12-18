@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T16:21:11.481Z",
+  "generatedAt": "2026-12-18T16:21:27.522Z",
   "articles": [
+    {
+      "lang": "ar",
+      "slug": "translate-cv-for-work-in-europe",
+      "url": "/blog/translate-cv-for-work-in-europe.html",
+      "title": "كيف أترجم سيرتي الذاتية للتقديم على وظائف في أوروبا دون تغيير معنى خبرتي؟",
+      "excerpt": "دليل عملي لترجمة السيرة الذاتية إلى لغة صاحب العمل الأوروبي، مع خطوات لمراجعة الخبرات والمسميات المهنية والشهادات وتجنب الترجمة المضللة.",
+      "category": "apply-guides",
+      "date": "2026-12-18",
+      "readingTime": 8,
+      "image": "/blog/images/WA-040_job-offer-sources-in-europe.jpg",
+      "imageAlt": "باحث عن عمل يراجع نسخة عربية وأخرى مترجمة من سيرته الذاتية على حاسوب محمول استعداداً للتقديم في أوروبا",
+      "imageWidth": 1200,
+      "imageHeight": 600
+    },
     {
       "lang": "ar",
       "slug": "job-offer-sources-in-europe",
@@ -9,7 +23,7 @@
       "title": "أين أجد عروض العمل في أوروبا التي لا تظهر في مواقع التوظيف العامة؟",
       "excerpt": "دليل عملي لاكتشاف عروض العمل الأوروبية عبر صفحات الشركات والبوابات الرسمية والمنصات المتخصصة، مع طريقة لتنظيم المصادر وتجنب الإعلانات المكررة.",
       "category": "work-in-europe",
-      "date": "2026-12-17",
+      "date": "2026-12-16",
       "readingTime": 9,
       "image": "/blog/images/WA-039_jobs-for-beginners-in-europe-experience-requirements.jpg",
       "imageAlt": "باحث عن عمل يقارن إعلانات الوظائف الأوروبية على حاسوب محمول ويستكشف صفحات التوظيف الرسمية للشركات",
