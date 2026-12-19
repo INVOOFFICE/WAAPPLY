@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T16:21:27.522Z",
+  "generatedAt": "2026-12-19T16:21:16.557Z",
   "articles": [
+    {
+      "lang": "ar",
+      "slug": "work-in-construction-in-poland-cities",
+      "url": "/blog/work-in-construction-in-poland-cities.html",
+      "title": "كيف أتحقق من فرص عملي في قطاع البناء البولندي إذا كنت لا أعرف المدن التي تتركز فيها الأوراش؟",
+      "excerpt": "خطوات عملية لترتيب بحثك عن العمل في البناء في بولندا جغرافياً، والتحقق من الأوراش والمصادر الرسمية قبل إرسال أي طلب.",
+      "category": "work-by-country",
+      "date": "2026-12-19",
+      "readingTime": 7,
+      "image": "/blog/images/WA-041_translate-cv-for-work-in-europe.jpg",
+      "imageAlt": "عامل بناء يراجع مخططاً أمام ورش في مدينة بولندية",
+      "imageWidth": 1200,
+      "imageHeight": 600
+    },
     {
       "lang": "ar",
       "slug": "translate-cv-for-work-in-europe",
@@ -9,7 +23,7 @@
       "title": "كيف أترجم سيرتي الذاتية للتقديم على وظائف في أوروبا دون تغيير معنى خبرتي؟",
       "excerpt": "دليل عملي لترجمة السيرة الذاتية إلى لغة صاحب العمل الأوروبي، مع خطوات لمراجعة الخبرات والمسميات المهنية والشهادات وتجنب الترجمة المضللة.",
       "category": "apply-guides",
-      "date": "2026-12-18",
+      "date": "2026-12-17",
       "readingTime": 8,
       "image": "/blog/images/WA-040_job-offer-sources-in-europe.jpg",
       "imageAlt": "باحث عن عمل يراجع نسخة عربية وأخرى مترجمة من سيرته الذاتية على حاسوب محمول استعداداً للتقديم في أوروبا",
