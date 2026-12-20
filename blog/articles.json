@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T16:21:16.557Z",
+  "generatedAt": "2026-12-20T16:21:18.496Z",
   "articles": [
+    {
+      "lang": "ar",
+      "slug": "work-in-construction-sites-in-europe",
+      "url": "/blog/work-in-construction-sites-in-europe.html",
+      "title": "لماذا تختلف وظائف العمل في البناء بأوروبا بين الورش الصغيرة والمشاريع الكبرى؟",
+      "excerpt": "شرح عملي للفروق بين الورش الصغيرة والمشاريع الكبرى في أوروبا، مع طريقة لفهم المهام والتخصصات وتقييم وضوح إعلانات وظائف البناء.",
+      "category": "work-by-sector",
+      "date": "2026-12-20",
+      "readingTime": 8,
+      "image": "/blog/images/WA-042_work-in-construction-in-poland-cities.jpg",
+      "imageAlt": "عامل بناء يرتدي خوذة وسترة واقية يراجع مخططاً مع زملائه في موقع إنشائي أوروبي تظهر فيه فرق عمل متخصصة",
+      "imageWidth": 1200,
+      "imageHeight": 600
+    },
     {
       "lang": "ar",
       "slug": "work-in-construction-in-poland-cities",
@@ -9,7 +23,7 @@
       "title": "كيف أتحقق من فرص عملي في قطاع البناء البولندي إذا كنت لا أعرف المدن التي تتركز فيها الأوراش؟",
       "excerpt": "خطوات عملية لترتيب بحثك عن العمل في البناء في بولندا جغرافياً، والتحقق من الأوراش والمصادر الرسمية قبل إرسال أي طلب.",
       "category": "work-by-country",
-      "date": "2026-12-19",
+      "date": "2026-12-18",
       "readingTime": 7,
       "image": "/blog/images/WA-041_translate-cv-for-work-in-europe.jpg",
       "imageAlt": "عامل بناء يراجع مخططاً أمام ورش في مدينة بولندية",
