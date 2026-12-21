@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T16:21:18.496Z",
+  "generatedAt": "2026-12-21T16:21:09.972Z",
   "articles": [
+    {
+      "lang": "ar",
+      "slug": "shift-work-system-in-europe",
+      "url": "/blog/shift-work-system-in-europe.html",
+      "title": "ماذا يعني نظام العمل بالمناوبات في أوروبا وكيف تفهم جدول دوامك قبل قبول الوظيفة؟",
+      "excerpt": "دليل عملي لفهم المناوبات الثابتة والمتناوبة والمتغيرة في أوروبا، مع جدول توضيحي وأسئلة تساعدك على تقييم مواعيد العمل.",
+      "category": "work-conditions",
+      "date": "2026-12-21",
+      "readingTime": 8,
+      "image": "/blog/images/WA-043_work-in-construction-sites-in-europe.jpg",
+      "imageAlt": "عامل في مستودع أوروبي يراجع جدول المناوبات على لوحة تنظيم العمل داخل موقع مهني حديث",
+      "imageWidth": 1200,
+      "imageHeight": 600
+    },
     {
       "lang": "ar",
       "slug": "work-in-construction-sites-in-europe",
@@ -9,7 +23,7 @@
       "title": "لماذا تختلف وظائف العمل في البناء بأوروبا بين الورش الصغيرة والمشاريع الكبرى؟",
       "excerpt": "شرح عملي للفروق بين الورش الصغيرة والمشاريع الكبرى في أوروبا، مع طريقة لفهم المهام والتخصصات وتقييم وضوح إعلانات وظائف البناء.",
       "category": "work-by-sector",
-      "date": "2026-12-20",
+      "date": "2026-12-19",
       "readingTime": 8,
       "image": "/blog/images/WA-042_work-in-construction-in-poland-cities.jpg",
       "imageAlt": "عامل بناء يرتدي خوذة وسترة واقية يراجع مخططاً مع زملائه في موقع إنشائي أوروبي تظهر فيه فرق عمل متخصصة",
