@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T16:21:28.365Z",
+  "generatedAt": "2026-12-23T16:21:15.534Z",
   "articles": [
+    {
+      "lang": "ar",
+      "slug": "prepare-for-fruit-picking-season-europe",
+      "url": "/blog/prepare-for-fruit-picking-season-europe.html",
+      "title": "كيف أستعد لجني الفواكه في أوروبا إذا لم أحدد موعد سفري بعد؟",
+      "excerpt": "يمكنكم الاستعداد لجني الفواكه في أوروبا قبل تحديد موعد السفر عبر تجهيز معلوماتكم المهنية، وتنظيم متابعة العروض، والتحقق من شروط العمل قبل الالتزام.",
+      "category": "seasonal-work",
+      "date": "2026-12-23",
+      "readingTime": 8,
+      "image": "/blog/images/WA-045_workplace-harassment-in-europe-reporting-rights.jpg",
+      "imageAlt": "عامل يجمع الفواكه في مزرعة أوروبية خلال موسم الحصاد مع صناديق مخصصة لجمع المحصول",
+      "imageWidth": 1200,
+      "imageHeight": 600
+    },
     {
       "lang": "ar",
       "slug": "workplace-harassment-in-europe-reporting-rights",
@@ -9,7 +23,7 @@
       "title": "ماذا تفعل إذا تعرضت للتحرش في مكان العمل بأوروبا وخشيت الإبلاغ عنه؟",
       "excerpt": "دليل عملي للتعامل مع التحرش في العمل بأوروبا، من توثيق الوقائع وتحديد جهة الشكوى إلى فهم مخاطر الانتقام وحماية الحقوق عند تغيير الوظيفة.",
       "category": "worker-rights",
-      "date": "2026-12-22",
+      "date": "2026-12-21",
       "readingTime": 9,
       "image": "/blog/images/WA-044_shift-work-system-in-europe.jpg",
       "imageAlt": "عامل يجلس في مكتب هادئ ويراجع ملاحظاته بشأن مضايقات في مكان العمل قبل طلب المشورة",
