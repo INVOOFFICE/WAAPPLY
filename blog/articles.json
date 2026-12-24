@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T16:21:15.534Z",
+  "generatedAt": "2026-12-24T16:21:55.946Z",
   "articles": [
+    {
+      "lang": "ar",
+      "slug": "short-certificates-work-europe",
+      "url": "/blog/short-certificates-work-europe.html",
+      "title": "كيف أختار شهادة قصيرة تثبت استعدادي للعمل في أوروبا دون خبرة مهنية؟",
+      "excerpt": "تعرفوا إلى طريقة اختيار تدريب قصير يرتبط بمتطلبات الوظيفة، والتحقق من الشهادة والجهة المانحة، ومواصلة التقديم دون خبرة سابقة.",
+      "category": "work-no-experience",
+      "date": "2026-12-24",
+      "readingTime": 9,
+      "image": "/blog/images/WA-046_prepare-for-fruit-picking-season-europe.jpg",
+      "imageAlt": "باحث عن عمل يقارن بين إعلانات الوظائف ومحتوى دورات مهنية قصيرة لاختيار شهادة مناسبة للعمل في أوروبا",
+      "imageWidth": 1200,
+      "imageHeight": 600
+    },
     {
       "lang": "ar",
       "slug": "prepare-for-fruit-picking-season-europe",
@@ -9,7 +23,7 @@
       "title": "كيف أستعد لجني الفواكه في أوروبا إذا لم أحدد موعد سفري بعد؟",
       "excerpt": "يمكنكم الاستعداد لجني الفواكه في أوروبا قبل تحديد موعد السفر عبر تجهيز معلوماتكم المهنية، وتنظيم متابعة العروض، والتحقق من شروط العمل قبل الالتزام.",
       "category": "seasonal-work",
-      "date": "2026-12-23",
+      "date": "2026-12-22",
       "readingTime": 8,
       "image": "/blog/images/WA-045_workplace-harassment-in-europe-reporting-rights.jpg",
       "imageAlt": "عامل يجمع الفواكه في مزرعة أوروبية خلال موسم الحصاد مع صناديق مخصصة لجمع المحصول",
