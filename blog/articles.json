@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T16:21:55.946Z",
+  "generatedAt": "2026-12-25T16:21:21.934Z",
   "articles": [
+    {
+      "lang": "ar",
+      "slug": "compare-job-opportunities-europe",
+      "url": "/blog/compare-job-opportunities-europe.html",
+      "title": "كيف أقارن بين فرص العمل في أوروبا قبل اختيار البلد الذي سأبحث فيه؟",
+      "excerpt": "استخدم معايير واضحة لمقارنة الوظائف في البلدان الأوروبية، وتقييم اللغة والخبرة وصاحب العمل والأهلية القانونية قبل تخصيص وقتك للتقديم.",
+      "category": "work-in-europe",
+      "date": "2026-12-25",
+      "readingTime": 9,
+      "image": "/blog/images/WA-047_short-certificates-work-europe.jpg",
+      "imageAlt": "باحث عن عمل يراجع جدولاً لمقارنة فرص العمل في بلدان أوروبية وفق الخبرة واللغة وشروط الوظائف",
+      "imageWidth": 1200,
+      "imageHeight": 600
+    },
     {
       "lang": "ar",
       "slug": "short-certificates-work-europe",
@@ -9,7 +23,7 @@
       "title": "كيف أختار شهادة قصيرة تثبت استعدادي للعمل في أوروبا دون خبرة مهنية؟",
       "excerpt": "تعرفوا إلى طريقة اختيار تدريب قصير يرتبط بمتطلبات الوظيفة، والتحقق من الشهادة والجهة المانحة، ومواصلة التقديم دون خبرة سابقة.",
       "category": "work-no-experience",
-      "date": "2026-12-24",
+      "date": "2026-12-23",
       "readingTime": 9,
       "image": "/blog/images/WA-046_prepare-for-fruit-picking-season-europe.jpg",
       "imageAlt": "باحث عن عمل يقارن بين إعلانات الوظائف ومحتوى دورات مهنية قصيرة لاختيار شهادة مناسبة للعمل في أوروبا",
