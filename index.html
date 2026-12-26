@@ -13,13 +13,16 @@
   html,body{margin:0;height:100%;overflow:hidden;background:#f6f8f7}
   iframe{display:block;width:100%;height:100%;border:0}
   body{box-sizing:border-box;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
-  #installer{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));padding:12px 18px;border:0;border-radius:99px;background:#123f31;color:#fff;font:600 15px system-ui;box-shadow:0 6px 18px #0004}
+  #installer{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:10px;padding:6px 20px 6px 6px;border:1px solid #ffffff26;border-radius:99px;background:linear-gradient(135deg,#0c372c,#1b624d);color:#fff;font:600 14px system-ui,sans-serif;cursor:pointer;box-shadow:0 10px 28px #0c372c55;transition:transform .2s,box-shadow .2s}
+  #installer[hidden]{display:none}
+  #installer:hover{transform:translateY(-2px);box-shadow:0 14px 34px #0c372c66}
+  #installer i{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#f6c358;color:#123f31}
 </style>
 </head>
 <body>
 <iframe title="WaApply" allow="clipboard-write"
   src="https://script.google.com/macros/s/AKfycbw5auf3UWApBtaERaavwFfdQceH4owVFwweiOEhjpzy32BkpyPMu1M7v1hUPbcnd_A/exec"></iframe>
-<button id="installer" hidden>📲 Installer l’application</button>
+<button id="installer" type="button" hidden><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg></i>Installer l’application</button>
 <script>
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
 let demande;const b=document.getElementById('installer');
