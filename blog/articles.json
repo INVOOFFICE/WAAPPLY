@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T16:21:21.934Z",
+  "generatedAt": "2026-12-26T16:21:48.222Z",
   "articles": [
+    {
+      "lang": "ar",
+      "slug": "verify-job-application-europe",
+      "url": "/blog/verify-job-application-europe.html",
+      "title": "كيف أتحقق من جدية طلب التوظيف قبل إرسال سيرتي الذاتية إلى شركة في أوروبا؟",
+      "excerpt": "دليل عملي للتحقق من هوية الشركة ومصداقية إعلان الوظيفة ورسائل التواصل، مع قائمة مراجعة تساعدك على حماية بياناتك قبل إرسال السيرة الذاتية.",
+      "category": "apply-guides",
+      "date": "2026-12-26",
+      "readingTime": 9,
+      "image": "/blog/images/WA-048_compare-job-opportunities-europe.jpg",
+      "imageAlt": "باحث عن عمل يراجع إعلان وظيفة وبريداً إلكترونياً للتحقق من هوية الشركة قبل إرسال السيرة الذاتية إلى شركة أوروبية",
+      "imageWidth": 1200,
+      "imageHeight": 600
+    },
     {
       "lang": "ar",
       "slug": "compare-job-opportunities-europe",
@@ -9,7 +23,7 @@
       "title": "كيف أقارن بين فرص العمل في أوروبا قبل اختيار البلد الذي سأبحث فيه؟",
       "excerpt": "استخدم معايير واضحة لمقارنة الوظائف في البلدان الأوروبية، وتقييم اللغة والخبرة وصاحب العمل والأهلية القانونية قبل تخصيص وقتك للتقديم.",
       "category": "work-in-europe",
-      "date": "2026-12-25",
+      "date": "2026-12-24",
       "readingTime": 9,
       "image": "/blog/images/WA-047_short-certificates-work-europe.jpg",
       "imageAlt": "باحث عن عمل يراجع جدولاً لمقارنة فرص العمل في بلدان أوروبية وفق الخبرة واللغة وشروط الوظائف",
