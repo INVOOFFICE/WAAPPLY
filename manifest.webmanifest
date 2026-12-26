@@ -1,31 +1,15 @@
 {
-  "name": "WAAPPLY",
-  "short_name": "WAAPPLY",
-  "lang": "ar",
-  "dir": "rtl",
+  "name": "WaApply",
+  "short_name": "WaApply",
+  "description": "Annuaire des recruteurs",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "start_url": "/",
-  "scope": "/",
-  "theme_color": "#0A0F1E",
-  "background_color": "#0A0F1E",
+  "background_color": "#f6f8f7",
+  "theme_color": "#123f31",
   "icons": [
-    {
-      "src": "assets/pwa/icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "assets/pwa/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "assets/pwa/maskable-icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
-    }
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
   ]
 }
