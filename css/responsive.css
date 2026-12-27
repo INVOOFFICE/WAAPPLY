@@ -1,0 +1,205 @@
+/* All global responsive breakpoints live here: 980px, 768px, 600px (mobile) and min-width 1200px/1600px (large screens). */
+
+@media(max-width:980px){
+  nav.main-nav{display:none;}
+  .header-cta .btn-outline{display:none;}
+  /* Mobile hides the two «ابدأ الآن» CTAs: the header button (the drawer keeps its own) */
+  .header-cta .btn-gold{display:none;}
+  .hamburger{display:flex;}
+
+  /* Sections */
+  .section-pad{padding:80px 0;}
+  .section-head{margin-bottom:44px;}
+
+
+  /* Spontanée */
+  .spontanee-grid{grid-template-columns:1fr; gap:40px;}
+  .spontanee-content{order:-1; max-width:640px; margin:0 auto;} 
+  .spontanee-features{grid-template-columns:1fr 1fr;}
+
+  /* Offer banners (europe + italia) */
+  .italia-banner{grid-template-columns:minmax(0,1fr); gap:40px; padding:var(--space-6);}
+  .italia-media{order:-1;}
+  .italia-body{max-width:640px; margin:0 auto; min-width:0;}
+
+  /* Free offers grid — two cards per row on tablet */
+  .free-offers-grid{grid-template-columns:repeat(2, minmax(0, 1fr));}
+
+  .footer-top{grid-template-columns:1fr; gap:var(--space-6);}
+
+  /* Mobile hides the bottom «ابدأ الآن» sticky CTA too (base display:none in components.css).
+     With the CTA hidden there is no fixed bar to clear, so body keeps no bottom
+     offset — the old `padding-bottom:78px` left an empty 78px strip of body
+     background below the footer (visible as a light band on mobile). */
+  .sticky-mobile-cta{display:none;}
+
+  /* Promo hero */
+  .promo-hero-inner{padding:48px var(--space-5) 40px;}
+  .promo-choice-card{padding:24px 16px 26px;}
+  .promo-choice-title{font-size:clamp(18px,1.9vw,24px);}
+  .promo-metric{padding:0 12px;}
+}
+
+@media(max-width:768px){
+  .promo-hero{min-height:auto;}
+  .promo-hero-inner{padding:44px var(--space-5) 36px;}
+  .promo-hero-title{font-size:clamp(26px,5.4vw,36px);}
+  .promo-choice-box{grid-template-columns:1fr; max-width:560px;}
+  .promo-choice-card{padding:24px 20px;}
+  .promo-choice-card + .promo-choice-card{border-inline-start:0; border-top:1px solid rgba(255,255,255,.14);}
+  .promo-choice-cta .btn,.promo-choice-cta .promo-btn-outline-green{max-width:320px;}
+  .promo-metrics{flex-wrap:wrap; gap:14px 0;}
+  .promo-metric{flex:1 1 33%; padding:0 10px;}
+  .promo-metric-n .counter{font-size:clamp(24px,4vw,32px);}
+
+  /* Free offers page (offers.html) */
+  .offers-grid{grid-template-columns:1fr;}
+
+  /* Google Reviews + Canada */
+  .reviews-grid{grid-template-columns:1fr;}
+  .gr-card,
+  .ca-card,
+  .wa-card,
+  .fr-card{padding:52px var(--space-7) 48px;}
+}
+
+@media(max-width:600px){
+  .container{padding:0 var(--space-5);}
+  .header-inner{padding:var(--space-3) var(--space-5);}
+  .logo-img{height:40px;}
+
+  .section-pad{padding:64px 0;}
+  .section-title{margin-bottom:var(--space-3);}
+
+
+
+  /* Spontanée mobile */
+  .spontanee-grid{gap:var(--space-7);}
+  .spontanee-features{grid-template-columns:1fr;}
+  .spontanee-title{font-size:clamp(24px, 5.5vw, 32px);}
+  .spontanee-sub{font-size:var(--fs-base);}
+  .spontanee-media{max-width:400px;}
+
+  /* Offer banners mobile (europe + italia) */
+  .italia-title{font-size:clamp(24px, 5.5vw, 32px);}
+
+  /* Free offers grid — one card per row on mobile */
+  .free-offers-grid{grid-template-columns:1fr;}
+
+  /* Google Reviews + Canada mobile */
+  .gr-card,
+  .ca-card,
+  .wa-card,
+  .fr-card{padding:40px var(--space-5) 36px; border-radius:var(--radius);}
+  .gr-brand,
+  .ca-brand,
+  .wa-brand,
+  .fr-brand{flex-wrap:wrap; justify-content:center; row-gap:var(--space-1);}
+  .gr-title,
+  .ca-title,
+  .wa-title,
+  .fr-title{font-size:clamp(24px, 6vw, 32px);}
+  .gr-sub,
+  .ca-sub,
+  .wa-sub,
+  .fr-sub{font-size:var(--fs-base);}
+  .gr-actions,
+  .ca-actions,
+  .wa-actions,
+  .fr-actions{flex-direction:column; align-items:stretch; gap:var(--space-3); padding-top:var(--space-7);}
+  .gr-actions .btn,
+  .ca-actions .btn,
+  .wa-actions .btn,
+  .fr-actions .btn{width:100%; min-width:0;}
+
+  /* Google Reviews footer link */
+
+
+  /* Free offers page mobile (offers.html) */
+  .offers-hero .container{padding:44px var(--space-5) 40px;}
+  .offers-hero-sub{font-size:var(--fs-base);}
+  .offers-opps{padding-bottom:64px;}
+  .offer-card{padding:var(--space-5);}
+  .offer-actions{grid-template-columns:1fr;}
+  .offer-email-copy{margin-inline-start:0; width:100%; justify-content:center;}
+  .offers-pager{gap:var(--space-2);}
+  .offers-pager-num{min-width:36px; height:36px;}
+  .offers-pager-prev,.offers-pager-next{padding:10px 14px;}
+  .offer-cta-premium{flex-direction:column; gap:var(--space-2); text-align:center;}
+  .pm-panel{padding:var(--space-6) var(--space-4) var(--space-5); margin-top:auto; border-radius:var(--radius-lg) var(--radius-lg) 0 0; max-height:85vh; overflow-y:auto;}
+  .pm-overlay{align-items:flex-end; padding:0;}
+  .pm-list{grid-template-columns:1fr;}
+
+  .faq-q{padding:var(--space-4) var(--space-4); font-size:var(--fs-base);}
+  .faq-a-inner{padding:0 var(--space-4) var(--space-5);}
+
+  .btn{width:100%;}
+
+  .footer-links{gap:var(--space-10);}
+
+  /* Promo hero mobile */
+  .promo-hero-inner{padding:40px 16px 32px;}
+  .promo-badge{font-size:11px; padding:5px 14px;}
+  .promo-hero-title{font-size:clamp(26px,8vw,34px);}
+  .promo-brand-stack{margin-bottom:24px;}
+  .promo-choice-box{margin-bottom:24px; border-radius:var(--radius);}
+  .promo-choice-card{padding:20px 16px;}
+  .promo-choice-title{font-size:clamp(20px,5.4vw,24px); margin-bottom:16px;}
+  .promo-choice-cta .btn,.promo-choice-cta .promo-btn-outline-green{max-width:100%; min-height:56px;}
+  .promo-offer-title{font-size:clamp(20px,5.6vw,26px); margin-bottom:14px;}
+  .promo-metrics{gap:10px 0;}
+  .promo-metric{flex:1 1 50%; padding:8px 6px;}
+  .promo-metric + .promo-metric{border-inline-start:0;}
+  .promo-metric-n .counter,.promo-metric-text{font-size:clamp(22px,6vw,30px); white-space:normal;}
+  .promo-metric-l{font-size:12px;}
+  .promo-disclaimer{font-size:10.5px;}
+}
+
+/* ===== PWA surfaces (install invitation + update notice — js/pwa.js) ===== */
+@media(max-width:980px){
+  /* Near the bottom edge (space-3 breathing room + safe area). The sticky mobile CTA is
+     hidden at this breakpoint and body has no bottom offset, so there is no 78px bar to clear. */
+  .pwa-install, .pwa-update{
+    bottom:calc(var(--space-3) + env(safe-area-inset-bottom, 0px));
+    width:min(440px, calc(100% - var(--space-5)));
+  }
+}
+@media(max-width:600px){
+  .pwa-install, .pwa-update{padding:var(--space-4);}
+  .pwa-install-actions{flex-direction:column;}
+  .pwa-update-actions{width:100%;}
+  .pwa-update-actions .btn{flex:1;}
+}
+
+/* ===== Desktop large (1440px+) ===== */
+@media(min-width:1200px){
+  .promo-hero-inner{max-width:min(94vw,1500px);}
+}
+
+@media(min-width:1600px){
+  .promo-hero-inner{max-width:min(92vw,1600px); padding:64px 72px 52px;}
+  .promo-hero-title{font-size:clamp(36px,3vw,50px);}
+}
+
+/* ===== Short-height desktops — keep the promo hero within the first viewport.
+   Reduces vertical margins, block gaps and card padding first, then title sizes,
+   so the whole #top content (badge + title + 3 cards + metrics + disclaimer) fits
+   under the header without scrolling on a ~768px-tall laptop (Chrome bars visible).
+   Scoped to desktop widths only: on mobile the hero stacks and may scroll. ===== */
+@media(max-height:780px) and (min-width:981px){
+  .promo-hero-inner{padding:24px var(--space-6) 20px;}
+  .promo-brand-stack{margin-bottom:16px;}
+  .promo-badge{margin-bottom:12px;}
+  .promo-hero-title{font-size:clamp(28px,3.4vw,38px);}
+  .promo-choice-box{margin-bottom:16px;}
+  .promo-choice-card{padding:16px 20px 18px;}
+  .promo-choice-tag{margin:0 0 6px;}
+  .promo-choice-title{font-size:clamp(18px,1.6vw,21px); margin:0 0 12px;}
+  .promo-offer-title{font-size:clamp(20px,2vw,25px); margin:0 0 10px;}
+  .promo-metric-n{min-height:34px;}
+  .promo-metric-n .counter,.promo-metric-text{font-size:clamp(24px,2.4vw,32px);}
+  .promo-metric-text{font-size:clamp(18px,1.7vw,22px);}
+  .promo-metric-prefix{font-size:clamp(16px,1.6vw,20px);}
+  .promo-metric-l{margin-top:4px;}
+  .promo-disclaimer{margin:12px 0 0;}
+}

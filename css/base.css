@@ -1,0 +1,52 @@
+/* Global base: html/body, typography, global utilities, focus visibility. */
+html{scroll-behavior:smooth;}
+body{
+  font-family: var(--font-ar);
+  background: var(--bg);
+  color: var(--text);
+  font-size:var(--fs-base);
+  line-height:1.8;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+  position:relative;
+}
+h1,h2,h3,h4{
+  font-family: var(--font-heading);
+  letter-spacing:0;               /* negative tracking breaks Arabic joins */
+  text-wrap:balance;              /* progressive: nicer multi-line headings, no-op if unsupported */
+}
+h1,h2{font-weight:700;}
+h3{font-weight:700;}
+h4{font-weight:600;}
+::selection{background:var(--blue); color:#fff;}
+
+.text-gradient-gold{
+  background:var(--grad-gold); -webkit-background-clip:text; background-clip:text; color:transparent;
+}
+.latin{font-family: var(--font-lat); letter-spacing:0.2px;}
+
+
+/* focus visibility */
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible{
+  outline:2px solid var(--blue); outline-offset:2px;
+}
+
+/* Touch: prevent double-tap-to-zoom delay on interactive controls (buttons, links, taps). */
+a, button, [role="button"], input, select, textarea, summary{
+  touch-action: manipulation;
+}
+
+/* Skip link: hidden until keyboard-focused (first focusable element in body) */
+.skip-link{
+  position:absolute; top:-52px; right:16px; z-index:200;
+  background:var(--navy); color:#fff; padding:var(--space-2) var(--space-4);
+  border-radius:0 0 var(--radius-sm) var(--radius-sm); font-weight:600; font-size:var(--fs-sm);
+  transition:top .2s ease;
+}
+.skip-link:focus{top:0;}
+
+/* Screen-reader only: visually hidden but accessible to AT */
+.sr-only{
+  position:absolute; width:1px; height:1px; padding:0; margin:-1px;
+  overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0;
+}
