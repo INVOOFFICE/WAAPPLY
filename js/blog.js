@@ -292,10 +292,26 @@ function blogFileImages() {
 
 if (document.readyState === 'loading') {
   document.addEventListener('DOMContentLoaded', function () {
+    syncWaApplyArticle();
     blogFileImages();
     initBlogHub();
   });
 } else {
+  syncWaApplyArticle();
   blogFileImages();
   initBlogHub();
+}
+
+/* Articles déjà publiés : conserver leurs fichiers sans modifier les empreintes
+   enregistrées par le moteur. Ne cibler que les anciens contacts de WaApply. */
+function syncWaApplyArticle() {
+  if (!document.querySelector('.b-article')) return;
+  var theme = document.querySelector('meta[name="theme-color"]');
+  if (theme) theme.content = '#123f31';
+  var contacts = document.querySelectorAll('.b-cta-actions a.b-btn, .footer-links a');
+  contacts.forEach(function (link) {
+    if (/^https:\/\/wa\.me\/(?:32465327875|34603875644)\/?$/.test(link.getAttribute('href'))) {
+      link.href = 'https://wa.me/212718998229';
+    }
+  });
 }

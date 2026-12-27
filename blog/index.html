@@ -11,75 +11,123 @@
 <meta name="google-adsense-account" content="ca-pub-2269008589730162">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2269008589730162" crossorigin="anonymous"></script>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WHHWMGFV"></script>
-<style>
-  *{box-sizing:border-box}
-  body{margin:0;background:#f6f8f7;color:#123f31;font:16px/1.7 system-ui,"Segoe UI",Tahoma,sans-serif}
-  header{background:linear-gradient(135deg,#0c372c,#1b624d);color:#fff;padding:calc(20px + env(safe-area-inset-top)) max(16px,calc(50% - 540px)) 36px}
-  header a{display:inline-block;background:#f6c358;color:#123f31;text-decoration:none;font-weight:700;border-radius:99px;padding:6px 18px}
-  h1{margin:24px 0 4px;font-size:clamp(26px,5vw,38px);line-height:1.4}
-  header p{margin:0;opacity:.85}
-  main{max-width:1112px;margin:auto;padding:20px 16px 40px}
-  input{width:100%;padding:12px 16px;font:inherit;border:1px solid #cfdcd5;border-radius:12px;background:#fff}
-  #filtres{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 20px}
-  button{font:inherit;cursor:pointer;border:1px solid #cfdcd5;background:#fff;color:#123f31;border-radius:99px;padding:5px 16px}
-  button[aria-pressed=true],#plus{background:#123f31;color:#fff}
-  #liste{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
-  article a{display:block;height:100%;background:#fff;border:1px solid #e2ebe6;border-radius:16px;overflow:hidden;color:inherit;text-decoration:none}
-  article a:hover{border-color:#1b624d}
-  article img{display:block;width:100%;aspect-ratio:2/1;object-fit:cover;background:#e8f0ea}
-  article div{padding:14px 16px}
-  h2{margin:4px 0 8px;font-size:18px;line-height:1.6}
-  small{color:#5d7a6e}
-  article p{margin:0;font-size:14px;color:#47645a}
-  #etat{text-align:center}
-  #plus{display:block;margin:28px auto 0}
-  [hidden]{display:none!important}
-</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="../assets/blog.css">
 </head>
-<body>
-<header>
-  <a href="../">فتح تطبيق WaApply</a>
-  <h1>مدونة WaApply</h1>
-  <p>أدلة ونصائح عملية للعمل في أوروبا</p>
+<body class="blog-index">
+<a class="skip-link" href="#main">تخطى إلى المحتوى</a>
+<header id="site-header">
+  <div class="header-inner">
+    <a href="../" class="logo" aria-label="WaApply — الرئيسية"><span class="b-logo" aria-hidden="true"></span></a>
+    <div class="header-cta">
+      <a class="btn btn-gold" href="../">فتح التطبيق
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M20 12H4m7 7-7-7 7-7"/></svg>
+      </a>
+    </div>
+  </div>
 </header>
-<main>
-  <input id="q" type="search" placeholder="ابحث عن مقال…" aria-label="ابحث عن مقال">
-  <nav id="filtres" aria-label="الأقسام"></nav>
-  <p id="etat" role="status">جارٍ التحميل…</p>
-  <section id="liste"></section>
+<main id="main">
+  <section class="blog-hero" aria-labelledby="blog-title">
+    <div class="hero-copy">
+      <h1 id="blog-title">مدوّنة <bdi class="latin">WaApply</bdi></h1>
+      <p>أدلة ونصائح عملية للعمل في أوروبا</p>
+      <label class="blog-search">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg>
+        <input id="q" type="search" placeholder="ابحث عن مقال…" aria-label="ابحث عن مقال" disabled>
+      </label>
+    </div>
+    <div class="hero-art" aria-hidden="true"></div>
+  </section>
+  <div class="blog-toolbar">
+    <nav id="filtres" aria-label="الأقسام"></nav>
+    <select id="categories" aria-label="اختر القسم" disabled></select>
+  </div>
+  <p id="etat" role="status">جارٍ تحميل المقالات…</p>
+  <section id="liste" aria-label="المقالات"></section>
   <button id="plus" type="button" hidden>عرض المزيد</button>
+  <noscript>يرجى تفعيل جافاسكريبت لعرض المقالات.</noscript>
 </main>
+<footer>
+  <div class="container">
+    <div class="footer-bottom">
+      <span class="latin" dir="ltr">© WaApply</span>
+      <a href="../">الرئيسية</a>
+      <a href="https://wa.me/212718998229" target="_blank" rel="noopener">تواصل معنا</a>
+      <a href="../terms.html">شروط الخدمة</a>
+      <a href="../privacy.html">سياسة الخصوصية</a>
+    </div>
+  </div>
+</footer>
 <script>
 const NOMS={'work-in-europe':'العمل في أوروبا','apply-guides':'دليل التقديم','work-by-country':'العمل حسب الدولة','work-by-sector':'العمل حسب القطاع','work-conditions':'شروط العمل والرواتب والعقود','worker-rights':'حقوق العمال','seasonal-work':'العمل الموسمي','work-no-experience':'العمل بدون خبرة'};
+const compact={'work-conditions':'الشروط والرواتب والعقود','work-no-experience':'بدون خبرة','work-by-country':'حسب الدولة','work-by-sector':'حسب القطاع'};
 const $=id=>document.getElementById(id);
 let tous=[],cat='',limite=9;
 function el(nom,texte){const n=document.createElement(nom);if(texte)n.textContent=texte;return n;}
-function carte(a){
-  const art=el('article'),lien=el('a'),corps=el('div');
+const dateAr=new Intl.DateTimeFormat('ar-MA',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
+function carte(a,index){
+  const art=el('article'), lien=el('a'), corps=el('div'), meta=el('div');
   lien.href=a.slug+'.html';
-  if(a.image){const i=el('img');i.src=a.image.replace(/^\/blog\//,'');i.alt=a.imageAlt||'';i.loading='lazy';lien.append(i);}
-  corps.append(el('small',[NOMS[a.category]||a.category,a.date,a.readingTime+' د قراءة'].join(' | ')),el('h2',a.title),el('p',a.excerpt));
+  corps.className='card-copy';
+  if(a.image){
+    const i=el('img');
+    i.src=a.image.replace(/^\/blog\//,'');
+    i.alt=a.imageAlt||'';
+    i.loading=index<3?'eager':'lazy';
+    i.decoding='async';
+    i.addEventListener('error',()=>i.remove(),{once:true});
+    lien.append(i);
+  }
+  const tag=el('span',NOMS[a.category]||a.category), date=el('time');
+  tag.className='b-cat';
+  date.dateTime=a.date||'';
+  date.textContent=Number.isFinite(Date.parse(a.date))?dateAr.format(new Date(a.date)):a.date||'';
+  meta.className='b-meta';
+  meta.append(tag,date);
+  const fin=el('div'), more=el('span','اقرأ المقال');
+  fin.className='card-end';
+  more.className='read-more';
+  fin.append(more);
+  if(a.readingTime)fin.append(el('small',a.readingTime+' د قراءة'));
+  corps.append(meta,el('h2',a.title),el('p',a.excerpt),fin);
   lien.append(corps);art.append(lien);return art;
 }
 function afficher(){
   const mot=$('q').value.trim().toLowerCase();
-  const r=tous.filter(a=>(!cat||a.category===cat)&&(a.title+' '+a.excerpt).toLowerCase().includes(mot));
+  const r=tous.filter(a=>(!cat||a.category===cat)&&(a.title+' '+(a.excerpt||'')).toLowerCase().includes(mot));
   $('liste').replaceChildren(...r.slice(0,limite).map(carte));
   $('plus').hidden=r.length<=limite;
-  $('etat').hidden=r.length>0;
-  $('etat').textContent='لا توجد مقالات مطابقة.';
+  $('etat').classList.toggle('sr-only',r.length>0);
+  $('etat').textContent=r.length?'عدد النتائج: '+r.length:'لا توجد مقالات مطابقة. جرّب كلمة أخرى أو غيّر القسم.';
+}
+function choisir(c){
+  cat=c;limite=9;
+  $('categories').value=cat;
+  for(const b of $('filtres').children)b.setAttribute('aria-pressed',b.value===cat);
+  afficher();
 }
 function filtres(){
-  ['',...new Set(tous.map(a=>a.category))].forEach(c=>{
-    const b=el('button',c?NOMS[c]||c:'الكل');b.type='button';b.setAttribute('aria-pressed',c===cat);
-    b.onclick=()=>{cat=c;limite=9;[...$('filtres').children].forEach(x=>x.setAttribute('aria-pressed',x===b));afficher();};
+  for(const c of ['',...new Set(tous.map(a=>a.category).filter(Boolean))]){
+    const label=c?NOMS[c]||c:'الكل';
+    const b=el('button',compact[c]||label);
+    b.type='button';b.value=c;b.setAttribute('aria-pressed',c===cat);
+    b.onclick=()=>choisir(c);
     $('filtres').append(b);
-  });
+    $('categories').add(new Option(c?label:'كل الأقسام',c));
+  }
+  $('categories').onchange=e=>choisir(e.target.value);
+  $('categories').disabled=$('q').disabled=false;
 }
 $('q').oninput=()=>{limite=9;afficher();};
-$('plus').onclick=()=>{limite+=9;afficher();};
+$('plus').onclick=()=>{
+  const next=limite;
+  limite+=9;afficher();
+  const first=$('liste').children[next];
+  if(first)first.querySelector('a').focus({preventScroll:true});
+};
 fetch('articles.json',{cache:'no-cache'})
-  .then(r=>{if(!r.ok)throw 0;return r.json();})
+  .then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json();})
   .then(d=>{tous=d.articles;filtres();afficher();})
   .catch(()=>{$('etat').textContent='تعذّر تحميل المقالات. أعد تحميل الصفحة.';});
 </script>
