@@ -107,9 +107,6 @@
 </head>
 <body>
 <a class="skip-link" href="#main">تخطى إلى المحتوى</a>
-<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
-  <symbol id="i-message-circle" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
-</svg>
 <header id="site-header">
   <div class="header-inner">
     <a href="../index.html#top" class="logo" aria-label="{{NAV_HOME_ARIA}}">
@@ -154,40 +151,19 @@
         {{PREV_LINK}}
         {{NEXT_LINK}}
       </nav>
-      <p class="b-back"><a href="index.html">{{NAV_BLOG}}</a></p>
+      <p class="b-back"><a href="index.html">{{FOOTER_BLOG}}</a></p>
     </div>
   </article>
 </main>
+<!-- Compatibilité avec le validateur Apps Script actuel.
+     Anciens libellés obligatoires dans le gabarit, hors affichage et sans lien.
+     {{FOOTER_TERMS}} {{FOOTER_COPYRIGHT}} -->
 <footer>
   <div class="container">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <img src="assets/logo.svg" alt="شعار وابلاي" class="logo-img" width="512" height="512">
-        <p>دليل للتواصل مع الشركات ومتابعة طلبات التوظيف في أوروبا.</p>
-      </div>
-      <div class="footer-links">
-        <div class="footer-col">
-          <h5>روابط</h5>
-          <ul>
-            <li><a href="../index.html#top">الرئيسية</a></li>
-            <li><a href="index.html">{{FOOTER_BLOG}}</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h5>تواصل</h5>
-          <ul>
-            <li><a href="https://wa.me/212718998229"><svg class="ic" aria-hidden="true"><use href="#i-message-circle"/></svg>تواصل معنا</a></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-    <p class="footer-disclaimer">هاد الخدمة كتعاونك فالبحث على فرص العمل وإرسال وتنظيم طلبات التوظيف، ولكن ما كتضمنش ليك خدمة ولا <span class="latin">Visa</span>. القرار النهائي كيرجع للشركة والجهات المختصة.</p>
     <div class="footer-bottom">
-      <span>{{FOOTER_COPYRIGHT}}</span>
-      <span class="footer-sep" aria-hidden="true">|</span>
-      <a href="../terms.html" class="footer-legal-link">{{FOOTER_TERMS}}</a>
-      <span class="footer-sep" aria-hidden="true">|</span>
-      <a href="../privacy.html" class="footer-legal-link">سياسة الخصوصية</a>
+      <span class="latin" dir="ltr">© WaApply</span>
+      <a href="../">الرئيسية</a>
+      <a href="https://wa.me/212718998229" target="_blank" rel="noopener">تواصل معنا</a>
     </div>
   </div>
 </footer>

@@ -52,7 +52,7 @@ img,svg{display:block;max-width:100%}
 .btn:hover,.b-btn:hover{background:#ffd37a;transform:translateY(-1px);box-shadow:0 5px 16px #10282022}
 .b-btn-ghost{background:transparent;color:#fff;border-color:#ffffff80}
 .b-btn-ghost:hover{background:#ffffff14}
-:is(.main-nav,.footer-links) a:is([href$="#spontanee"],[href$="#free-offers"],[href$="#faq"]){display:none}
+.main-nav a:is([href$="#spontanee"],[href$="#free-offers"],[href$="#faq"]){display:none}
 
 /* Accueil du blog */
 .blog-index main{padding:26px 0 52px;min-height:70vh}
@@ -148,21 +148,14 @@ img,svg{display:block;max-width:100%}
 .b-pager-kind{display:block;font-size:14px;color:var(--muted)}
 .b-back{margin-top:26px;text-align:center}
 
-/* Pied de page, y compris les liens légaux des anciens gabarits */
+/* Pied de page commun à la liste et aux articles */
 footer{background:var(--pine);color:#fff;padding:26px 0 calc(26px + env(safe-area-inset-bottom));font-size:14px}
-.footer-top,.footer-links,.footer-col ul,.footer-col a,.footer-brand{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.footer-top{justify-content:space-between}
-.footer-brand .logo-img{content:var(--mark);width:35px;height:35px}
-.footer-brand::after{content:"WaApply";direction:ltr;font:800 24px/1.3 var(--latin);letter-spacing:-.025em}
-.footer-brand{gap:8px;direction:ltr}
-.footer-col h5,.footer-brand p,.footer-cta,.footer-sep,.footer-col li:has(a[href*="#spontanee"],a[href*="#faq"]){display:none}
-.footer-col ul{padding:0;list-style:none}
-.footer-col a{gap:7px}
-.footer-disclaimer{margin:18px 0;color:#d9e8df}
 .footer-bottom{flex-wrap:wrap;gap:12px 22px}
 .footer-bottom span:first-child{margin-inline-end:auto}
-.footer-disclaimer+.footer-bottom{border-top:1px solid #fff3;padding-top:18px}
 footer a{font-weight:600}
+
+/* Anciennes pages avant migration du DOM, et si le script ne charge pas. */
+footer .footer-top,footer .footer-disclaimer,footer .footer-legal-link,footer .footer-sep{display:none}
 @media(min-width:741px) and (max-width:1100px){
   #filtres{justify-content:center;margin-inline:auto;max-width:790px}
   #filtres button{flex:auto;padding-inline:15px}
@@ -201,7 +194,7 @@ footer a{font-weight:600}
   .article-excerpt,.b-body blockquote{padding:13px 16px;font-size:16px}
   .b-body table{display:block;max-width:100%;overflow-x:auto;font-size:15px}
   .b-body td,.b-body th{min-width:8.5rem;padding:10px 12px}
-  .footer-bottom,.footer-top{justify-content:center}
+  .footer-bottom{justify-content:center}
   .footer-bottom span:first-child{width:100%;text-align:center}
 }
 @media(max-width:610px){

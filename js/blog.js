@@ -308,10 +308,32 @@ function syncWaApplyArticle() {
   if (!document.querySelector('.b-article')) return;
   var theme = document.querySelector('meta[name="theme-color"]');
   if (theme) theme.content = '#123f31';
-  var contacts = document.querySelectorAll('.b-cta-actions a.b-btn, .footer-links a');
+  var whatsapp = 'https://wa.me/212718998229';
+  var contacts = document.querySelectorAll('.b-cta-actions a.b-btn');
   contacts.forEach(function (link) {
     if (/^https:\/\/wa\.me\/(?:32465327875|34603875644)\/?$/.test(link.getAttribute('href'))) {
-      link.href = 'https://wa.me/212718998229';
+      link.href = whatsapp;
     }
   });
+
+  // Seules les pages de l'ancien gabarit ont un bloc .footer-top.
+  // Conserver leurs fichiers Git et donc les SHA enregistrés dans Sheets.
+  var container = document.querySelector('body > footer > .container');
+  if (!container || !container.querySelector('.footer-top')) return;
+  var bar = document.createElement('div');
+  bar.className = 'footer-bottom';
+  var brand = document.createElement('span');
+  brand.className = 'latin';
+  brand.dir = 'ltr';
+  brand.textContent = '© WaApply';
+  var home = document.createElement('a');
+  home.href = '../';
+  home.textContent = 'الرئيسية';
+  var contact = document.createElement('a');
+  contact.href = whatsapp;
+  contact.target = '_blank';
+  contact.rel = 'noopener';
+  contact.textContent = 'تواصل معنا';
+  bar.append(brand, home, contact);
+  container.replaceChildren(bar);
 }
