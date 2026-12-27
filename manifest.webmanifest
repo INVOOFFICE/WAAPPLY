@@ -2,6 +2,8 @@
   "name": "WaApply",
   "short_name": "WaApply",
   "description": "Annuaire des recruteurs",
+  "lang": "fr",
+  "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

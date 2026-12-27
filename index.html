@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#123f31">
+<meta name="description" content="Annuaire des recruteurs">
+<meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="WaApply">
 <link rel="manifest" href="manifest.webmanifest">
@@ -11,24 +13,38 @@
 <title>WaApply | Annuaire des recruteurs</title>
 <style>
   html,body{margin:0;height:100%;overflow:hidden;background:#f6f8f7}
-  iframe{display:block;width:100%;height:100%;border:0}
+  iframe{position:relative;display:block;width:100%;height:100%;border:0}
   body{box-sizing:border-box;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
   #installer{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:10px;padding:6px 20px 6px 6px;border:1px solid #ffffff26;border-radius:99px;background:linear-gradient(135deg,#0c372c,#1b624d);color:#fff;font:600 14px system-ui,sans-serif;cursor:pointer;box-shadow:0 10px 28px #0c372c55;transition:transform .2s,box-shadow .2s}
-  #installer[hidden]{display:none}
+  #installer[hidden],#fermer[hidden],#chargement[hidden]{display:none}
+  #fermer{position:fixed;right:10px;bottom:calc(56px + env(safe-area-inset-bottom));width:28px;height:28px;border:0;border-radius:50%;background:#123f31;color:#fff;font:18px/1 system-ui,sans-serif;cursor:pointer}
+  #chargement{position:fixed;inset:0;display:grid;place-items:center;color:#123f31;font:600 16px system-ui,sans-serif}
   #installer:hover{transform:translateY(-2px);box-shadow:0 14px 34px #0c372c66}
   #installer i{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#f6c358;color:#123f31}
 </style>
 </head>
 <body>
+<div id="chargement" role="status">Chargement…</div>
 <iframe title="WaApply" allow="clipboard-write"
   src="https://script.google.com/macros/s/AKfycbw5auf3UWApBtaERaavwFfdQceH4owVFwweiOEhjpzy32BkpyPMu1M7v1hUPbcnd_A/exec"></iframe>
 <button id="installer" type="button" hidden><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg></i>Installer l’application</button>
+<button id="fermer" type="button" aria-label="Masquer le bouton d’installation" hidden>×</button>
 <script>
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
-let demande;const b=document.getElementById('installer');
-addEventListener('beforeinstallprompt',e=>{e.preventDefault();demande=e;b.hidden=false;});
-b.onclick=async()=>{b.hidden=true;demande.prompt();await demande.userChoice;};
-addEventListener('appinstalled',()=>b.hidden=true);
+let demande;
+const b=document.getElementById('installer'),x=document.getElementById('fermer');
+const afficher=v=>{b.hidden=x.hidden=!v;};
+const installee=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+const ios=/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+if(ios&&!installee)afficher(true);
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();demande=e;afficher(true);});
+b.onclick=async()=>{
+  if(!demande){alert('Touchez le bouton Partager, puis « Sur l’écran d’accueil ».');return;}
+  afficher(false);demande.prompt();await demande.userChoice;demande=null;
+};
+x.onclick=()=>afficher(false);
+addEventListener('appinstalled',()=>afficher(false));
+document.querySelector('iframe').addEventListener('load',()=>document.getElementById('chargement').hidden=true);
 </script>
 </body>
 </html>
