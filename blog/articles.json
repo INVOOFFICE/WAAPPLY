@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T16:21:48.222Z",
+  "generatedAt": "2026-12-28T16:14:42.493Z",
   "articles": [
+    {
+      "lang": "ar",
+      "slug": "albahth-an-amal-fi-italia-lada-alsharikat",
+      "url": "/blog/albahth-an-amal-fi-italia-lada-alsharikat.html",
+      "title": "كيف أبحث عن عمل في إيطاليا إذا كانت إعلانات الوظائف لا توضح طبيعة الشركة التي ستوظفني؟",
+      "excerpt": "دليل عملي لفهم إعلانات الوظائف في إيطاليا، والتحقق من الشركات ووكالات التوظيف، ومعرفة الأسئلة المهمة قبل اختيار العرض المناسب.",
+      "category": "work-by-country",
+      "date": "2026-12-28",
+      "readingTime": 9,
+      "image": "/blog/images/WA-049_verify-job-application-europe.jpg",
+      "imageAlt": "باحث عن عمل يراجع إعلانات وظائف إيطالية ومعلومات الشركات ووكالات التوظيف على حاسوب محمول",
+      "imageWidth": 1200,
+      "imageHeight": 600
+    },
     {
       "lang": "ar",
       "slug": "verify-job-application-europe",
@@ -9,7 +23,7 @@
       "title": "كيف أتحقق من جدية طلب التوظيف قبل إرسال سيرتي الذاتية إلى شركة في أوروبا؟",
       "excerpt": "دليل عملي للتحقق من هوية الشركة ومصداقية إعلان الوظيفة ورسائل التواصل، مع قائمة مراجعة تساعدك على حماية بياناتك قبل إرسال السيرة الذاتية.",
       "category": "apply-guides",
-      "date": "2026-12-26",
+      "date": "2026-12-25",
       "readingTime": 9,
       "image": "/blog/images/WA-048_compare-job-opportunities-europe.jpg",
       "imageAlt": "باحث عن عمل يراجع إعلان وظيفة وبريداً إلكترونياً للتحقق من هوية الشركة قبل إرسال السيرة الذاتية إلى شركة أوروبية",
