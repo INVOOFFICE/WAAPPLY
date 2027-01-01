@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T16:14:42.493Z",
+  "generatedAt": "2027-01-01T16:14:43.709Z",
   "articles": [
+    {
+      "lang": "ar",
+      "slug": "maham-al-amal-fi-al-mustawdaat-al-urubiya",
+      "url": "/blog/maham-al-amal-fi-al-mustawdaat-al-urubiya.html",
+      "title": "كيف أفهم مهام العمل في المستودعات الأوروبية إذا كان الإعلان يذكر تجهيز الطلبات والتغليف معاً؟",
+      "excerpt": "شرح عملي لمراحل العمل داخل المستودعات الأوروبية، من استلام البضائع إلى الشحن، مع مقارنة المهام وطريقة قراءة الإعلانات الغامضة.",
+      "category": "work-by-sector",
+      "date": "2027-01-01",
+      "readingTime": 9,
+      "image": "/blog/images/WA-050_albahth-an-amal-fi-italia-lada-alsharikat.jpg",
+      "imageAlt": "عامل مستودع أوروبي يراجع المنتجات بجهاز مسح بجوار محطة تغليف وصناديق مرتبة للشحن",
+      "imageWidth": 1200,
+      "imageHeight": 600
+    },
     {
       "lang": "ar",
       "slug": "albahth-an-amal-fi-italia-lada-alsharikat",
@@ -9,7 +23,7 @@
       "title": "كيف أبحث عن عمل في إيطاليا إذا كانت إعلانات الوظائف لا توضح طبيعة الشركة التي ستوظفني؟",
       "excerpt": "دليل عملي لفهم إعلانات الوظائف في إيطاليا، والتحقق من الشركات ووكالات التوظيف، ومعرفة الأسئلة المهمة قبل اختيار العرض المناسب.",
       "category": "work-by-country",
-      "date": "2026-12-28",
+      "date": "2026-12-27",
       "readingTime": 9,
       "image": "/blog/images/WA-049_verify-job-application-europe.jpg",
       "imageAlt": "باحث عن عمل يراجع إعلانات وظائف إيطالية ومعلومات الشركات ووكالات التوظيف على حاسوب محمول",
